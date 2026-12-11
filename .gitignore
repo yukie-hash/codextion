@@ -1,6 +1,6 @@
 obj/
 .DS_Store
-subject/
+subject
 .vscode/
 a.out
 CLAUDE.md
